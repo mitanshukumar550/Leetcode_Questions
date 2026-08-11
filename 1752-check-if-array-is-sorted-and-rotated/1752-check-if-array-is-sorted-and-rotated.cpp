@@ -1,27 +1,18 @@
 class Solution {
 public:
     bool check(vector<int>& nums) {
-        int n = nums.size();
-
-        for (int k = 0; k < n; k++) {
-            bool sorted = true;
-
-            for (int i = 0; i < n - 1; i++) {
-                int current = nums[(i + k) % n];
-                int next = nums[(i + k + 1) % n];
-
-                if (current > next) {
-                    sorted = false;
-                    break;
-                }
+        int count = 0;
+        for (int i = 0; i < nums.size(); i++) {
+            if (nums[i] > nums[(i + 1) % nums.size()]) {
+                count++;
             }
-
-            if (sorted)
-                return true;
+            // We did %, so that after last index, we get the first index.(We
+            // can compare last & 0th index)
         }
-
-        return false;
+        return count <= 1; // If count = 0, array is already sorted.(NO DECREASE)
+                           // If count = 1, there is exactly one decrease.
     }
 };
-// TC = O(n^2)
-// SC = O(1)
+// Because in a sorted-and-rotated array, there can be only one place where a
+// bigger number is followed by a smaller number.
+// EX : 3 4 5 1 2
