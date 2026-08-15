@@ -1,27 +1,28 @@
-// Optimal Approach :
+// Brute-Force Approach :
 
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
         int n = nums.size();
-        int j = -1;
-        for (int i = 0; i < n; i++) {
-            if (nums[i] == 0) {
-                j = i; // j is the position(index) at which first 0 is found
-                break;
-            }
+
+        vector<int> temp;
+
+        for(int i = 0;i<n;i++)
+        {
+            if(nums[i] != 0) 
+                temp.push_back(nums[i]);
         }
 
-        if (j == -1) // No zero present
-            return;
+        for(int i = 0;i<temp.size();i++)
+        {
+            nums[i] = temp[i];
+        }
 
-        for (int i = j + 1; i < n; i++) {
-            if (nums[i] != 0) {
-                swap(nums[i], nums[j]);
-                j++;
-            }
+        for(int i = temp.size();i<n;i++)
+        {
+            nums[i] = 0;
         }
     }
 };
-// TC = O(x) + O(n-x) = O(n)  ,   where x is the position at which first 0 is
-// found SC = O(1)
+// TC = O(2n)
+// SC = O(x)  , where x is no. of non-zero numbers
