@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0283-move-zeroes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
