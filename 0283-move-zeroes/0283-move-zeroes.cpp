@@ -1,28 +1,18 @@
-// Brute-Force Approach :
+// My Approach :
 
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
-        int n = nums.size();
-
-        vector<int> temp;
-
-        for(int i = 0;i<n;i++)
+        int i = 0;
+        for(int j = 0;j<nums.size();j++)
         {
-            if(nums[i] != 0) 
-                temp.push_back(nums[i]);
-        }
-
-        for(int i = 0;i<temp.size();i++)
-        {
-            nums[i] = temp[i];
-        }
-
-        for(int i = temp.size();i<n;i++)
-        {
-            nums[i] = 0;
+            if(nums[j] != 0)
+            {
+                swap(nums[i],nums[j]);
+                i++;
+            }
         }
     }
 };
-// TC = O(2n)
-// SC = O(x)  , where x is no. of non-zero numbers
+// TC = O(N)
+// SC = O(1)
