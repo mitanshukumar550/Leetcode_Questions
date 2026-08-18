@@ -1,32 +1,19 @@
-// Better Solution (Using Hashing) : But Better than Optimal Solution
+// Brute-Force Approach :
 
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
         int n = nums.size();
 
-        map <int,int> mpp;
-        for(int i = 0;i<n;i++)
-        {
-            int num = nums[i];
-            int more = target - num;
-
-            if(mpp.find(more) != mpp.end())
-            {
-                return {mpp[more], i};
+        for (int i = 0; i < n; i++) {
+            for (int j = i + 1; j < n; j++) {
+                if (nums[i] + nums[j] == target) {
+                    return {i, j};
+                }
             }
-            mpp[num] = i;
         }
-        return {};
+        return {}; // If no pair is found
     }
 };
-// In case of Map,
-
-// TC = O(NlogN) 
-// SC = O(N)
-
-// In case of unordered Map,
-
-// TC = O(N)  (Best/Average)
-//    = O(N^2) (Worst)
-// SC = O(N)
+// TC = O(N^2)
+// SC = O(1)
