@@ -1,34 +1,32 @@
-// Optimal Solution :
+// Better Solution (Using Hashing) : But Better than Optimal Solution
 
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
+        int n = nums.size();
 
-        vector<pair<int, int>> arr;
+        map <int,int> mpp;
+        for(int i = 0;i<n;i++)
+        {
+            int num = nums[i];
+            int more = target - num;
 
-        for (int i = 0; i < nums.size(); i++) { // to preserve the indexes before sorting
-            arr.push_back({nums[i], i});
-        }
-
-        sort(arr.begin(), arr.end()); // -> O(NlogN)
-
-        int left = 0;  
-        int right = arr.size() - 1;
-
-        while (left < right) {
-            int sum = arr[left].first + arr[right].first;
-
-            if (sum == target) {
-                return {arr[left].second, arr[right].second};
-            } else if (sum > target) {
-                right--;
-            } else {
-                left++;
+            if(mpp.find(more) != mpp.end())
+            {
+                return {mpp[more], i};
             }
+            mpp[num] = i;
         }
-
         return {};
     }
 };
-// TC = O(N) + O(NlogN)
+// In case of Map,
+
+// TC = O(NlogN) 
+// SC = O(N)
+
+// In case of unordered Map,
+
+// TC = O(N)  (Best/Average)
+//    = O(N^2) (Worst)
 // SC = O(N)
