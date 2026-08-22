@@ -1,23 +1,23 @@
-// Brute-Solution :
+// Better Solution :
 
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
         int n = nums.size();
+        map<int,int> mpp;
+
         for(int i = 0;i<n;i++)
         {
-            int count = 0;
-            for(int j = 0;j<n;j++)
-            {
-                if(nums[i] == nums[j])
-                    count++;
-            }
-
-            if(count > n/2)
-                return nums[i];
+            mpp[nums[i]]++;
         }
-        return -1; // If no majority Element found
+
+        for(auto it:mpp)
+        {
+            if(it.second > n/2)
+                return it.first;
+        }
+        return -1;
     }
 };
-// TC = O(n^2)
-// SC = O(1)
+// TC = O(NlogN) + O(N)
+// SC = O(N)
