@@ -1,34 +1,41 @@
-// Better Solution :
+// Optimal Solution :
 
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
         int n = nums.size();
 
-        if(n==0)
-            return 0;
-
-        sort(nums.begin(),nums.end());
+        if(n==0)  return 0;
 
         int longest = 1;
-        int currentcnt = 0;
-        int lastSmaller = INT_MIN;
+        unordered_set<int> st;
         for(int i=0; i<n; i++)
         {
-            if(nums[i] - 1 == lastSmaller)
+            st.insert(nums[i]);
+        }
+
+        for(auto it:st)
+        {
+            if(st.find(it-1) == st.end())
             {
-                currentcnt++;
-                lastSmaller = nums[i];
+                int cnt = 1;
+                int x = it;
+
+                while(st.find(x+1) != st.end())
+                {
+                    x = x+1;
+                    cnt = cnt+1;
+                }
+
+                longest = max(longest,cnt);
             }
-            else if(nums[i] != lastSmaller)
-            {
-                currentcnt = 1;
-                lastSmaller = nums[i];
-            }
-            longest = max(longest,currentcnt);
         }
         return longest;
     }
 };
-// TC = O(nlogn) + O(n)
-// SC = O(1)
+// In Best Case of Unordered Set :
+// TC = O(3N)
+// TC = O(N)
+
+// For worst Case of Unordered Set, you have to take logN,
+// So, Brute Force is Better.
