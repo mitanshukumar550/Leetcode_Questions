@@ -1,16 +1,21 @@
-// Brute Solution :
+// Optimal Solution :
 
 class Solution {
 public:
-    int ncr(int n, int r)
+    vector<int> generateRow(int row)
     {
-        long long res = 1;
-        for(int i=0;i<r;i++)
+        long long ans = 1;
+        vector<int> ansRow;
+        ansRow.push_back(1);
+
+        for(int col=1;col<row;col++)
         {
-            res = res*(n-i);
-            res = res/(i+1);
+            ans = ans*(row-col);
+            ans = ans/col;
+
+            ansRow.push_back(ans);
         }
-        return res;
+        return ansRow;
     }
 
     vector<vector<int>> generate(int numRows) {
@@ -19,16 +24,12 @@ public:
         vector<vector<int>> ans; // To Store the Pascal Triangle
         for(int row=1; row<=n;row++)
         {
-            vector<int> ansRow;
-            for(int col=1; col<=row; col++)
-            {
-                ansRow.push_back(ncr(row-1,col-1));
-            }
-            ans.push_back(ansRow);
+            ans.push_back(generateRow(row));
         }
         return ans;
     }
 };
-// TC = O(N*N*r) = O(N^3)
+// TC = O(N*N)
 
-// We will not talk about SC, because we are using it to return, not to compute the solution.
+// SC = O(1) --> Auxiliary Space
+//    = O(N^2) --> Output Space
