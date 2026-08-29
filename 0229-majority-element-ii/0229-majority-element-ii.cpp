@@ -1,26 +1,24 @@
-// Better Solution :
+// My Solution :
 
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
         int n = nums.size();
 
-        vector<int> ans ;
+        vector<int> ans;
         map<int,int> mpp;
-
-        int mini = n/3 + 1;
         for(int i=0; i<n; i++)
         {
             mpp[nums[i]]++;
+        }
 
-            if(mpp[nums[i]] == mini)
-                ans.push_back(nums[i]);
-
-            if(ans.size() == 2)
-                break;    
+        for(auto it:mpp)
+        {
+            if(it.second > n/3)
+                ans.push_back(it.first);
         }
         return ans;
     }
 };
-// TC = O(nlogn)
-// SC = O(n)
+// TC = O(NlogN) + O(N)
+// SC = O(N)
