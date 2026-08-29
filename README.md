@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [1386-cinema-seat-allocation](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1386-cinema-seat-allocation) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sliding Window
@@ -120,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [2029-stone-game-ix](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2029-stone-game-ix) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Game Theory
@@ -173,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 ## Prefix Sum
 |  |
 | ------- |
