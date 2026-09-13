@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0835-image-overlap](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0835-image-overlap) |
 | [1386-cinema-seat-allocation](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1386-cinema-seat-allocation) |
 | [1563-stone-game-v](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1563-stone-game-v) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0054-spiral-matrix) |
+| [0835-image-overlap](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0835-image-overlap) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Enumeration
 |  |
