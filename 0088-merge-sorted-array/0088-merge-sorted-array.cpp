@@ -1,11 +1,35 @@
+// Using 3 pointers :
+
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
         
-        for(int i=m; i<m+n; i++)
+        int i = m-1;     //  → last actual element of nums1
+        int j = n-1;     //  → last element of nums2
+        int k = m+n-1;   //  → last position of nums1
+
+        while(i>=0 && j>=0)
         {
-            nums1[i] = nums2[i-m];
+            if(nums1[i] > nums2[j])
+            {
+                nums1[k] = nums1[i];
+                i--;
+                k--;
+            }
+            else
+            {
+                nums1[k] = nums2[j];
+                j--;
+                k--;
+            }
         }
-        sort(nums1.begin(),nums1.end());
+
+        // If nums2 still has elements
+        while(j>=0)
+        {
+            nums1[k] = nums2[j];
+            j--;
+            k--;
+        }
     }
 };
