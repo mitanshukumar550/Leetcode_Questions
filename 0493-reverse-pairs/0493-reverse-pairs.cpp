@@ -1,8 +1,6 @@
-// Optimal Solution : Using count as global Variable
-
+// Optimal Solution : Using count as Local Variable
 class Solution {
 public:
-    int cnt = 0; // Global Variable
     void merge(vector<int>& arr, int low, int mid, int high) // For Sorting and merge the array
     {
         vector<int> temp;
@@ -40,35 +38,39 @@ public:
         }
     }
 
-    void countPairs(vector<int> &arr, int low, int mid, int high) // Takes (n1+n2) which is equal to merge of n
+    int countPairs(vector<int> &arr, int low, int mid, int high)
     {
         int right = mid+1;
-        for(int i=low; i<=mid; i++) // n1
+        int cnt = 0;
+        for(int i=low; i<=mid; i++)
         {
-            while(right <= high && arr[i] > 2LL*arr[right]) // n2
+            while(right <= high && arr[i] > 2LL*arr[right])
             right++;
 
             cnt += (right - (mid+1));
         }
+        return cnt;
     }
 
-    void mergeSort(vector<int>& arr, int low, int high) // For break the array
+    int mergeSort(vector<int>& arr, int low, int high) // For break the array
     {
+        int cnt = 0;
         if (low == high)
-            return; // OR low >= high
+            return cnt; // OR low >= high //cnt is 0 here
         int mid = (low + high) / 2;
-        mergeSort(arr, low, mid);
-        mergeSort(arr, mid + 1, high);
+        cnt += mergeSort(arr, low, mid);
+        cnt += mergeSort(arr, mid + 1, high);
 
-        countPairs(arr, low, mid, high);
+        cnt += countPairs(arr, low, mid, high);
         merge(arr, low, mid, high);
+
+        return cnt;
     }
     int reversePairs(vector<int>& nums)
     {
         int n = nums.size();
 
-        mergeSort(nums,0,n-1);
-        return cnt;
+        return mergeSort(nums,0,n-1);
     }
 };
 // TC = nlogn + nlogn = 2*nlogn
