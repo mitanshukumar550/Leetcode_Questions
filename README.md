@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0835-image-overlap](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0835-image-overlap) |
 | [1386-cinema-seat-allocation](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1386-cinema-seat-allocation) |
@@ -127,11 +128,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3525-find-x-value-of-array-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3525-find-x-value-of-array-ii) |
 ## Ordered Set
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Math
 |  |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -240,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -313,4 +318,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1096-brace-expansion-ii) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
