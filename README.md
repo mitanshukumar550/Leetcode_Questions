@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0152-maximum-product-subarray) |
 | [0940-distinct-subsequences-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1563-stone-game-v](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1563-stone-game-v) |
