@@ -1,26 +1,19 @@
 class Solution {
 public:
-    long long ncr(int n, int r)
-    {
-        long long res = 1;
-        for(int i=0; i<r; i++)
+    vector<int> getRow(int rowIndex) {
+        
+        vector<int> res;
+
+        long long ans = 1;
+        res.push_back(ans);
+        for(int i=1; i<=rowIndex; i++)
         {
-            res = res * (n-i);
-            res = res / (i+1);
+            ans = ans * (rowIndex+1 - i);
+            ans = ans/i;
+            res.push_back(ans);
         }
         return res;
     }
-
-    vector<int> getRow(int rowIndex) {
-        
-        vector<int> ans;
-        for(int c=0; c <= rowIndex; c++)
-        {
-            long long res = ncr(rowIndex,c);
-            ans.push_back(res);
-        }
-        return ans;
-    }
-};    
-// TC = O(rowIndex * r)
-//  SC = O(1)
+};
+// TC = O(rowIndex);
+// SC = O(1)
