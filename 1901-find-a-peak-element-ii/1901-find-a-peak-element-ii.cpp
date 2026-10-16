@@ -1,3 +1,5 @@
+// Optimised Brute Force :
+
 class Solution {
 public:
     vector<int> findPeakGrid(vector<vector<int>>& mat) {
@@ -6,21 +8,21 @@ public:
 
         if(n==1 && m==1) return {0,0};
 
+        int maxi = INT_MIN;
+        vector<int> ans = {-1, -1};
         for(int i=0; i<n; i++)
         {
             for(int j=0; j<m; j++)
             {
-                if((i == 0 || mat[i][j] > mat[i-1][j]) && // top check
-                   (i == n-1 || mat[i][j] > mat[i+1][j]) && // bottom check
-                   (j == 0 || mat[i][j] > mat[i][j-1]) && // right check
-                   (j == m-1 || mat[i][j] > mat[i][j+1])) // left check
-                    {
-                        return {i,j};
-                    }
+                if(mat[i][j] > maxi) // Finding the largest element
+                {
+                    maxi = mat[i][j];
+                    ans = {i,j};
+                }
             }
         }
-        return {-1,-1};
+        return ans;
     }
 };
-// TC = O(n*m*4)
+// TC = O(n*m)
 // SC = O(1)
