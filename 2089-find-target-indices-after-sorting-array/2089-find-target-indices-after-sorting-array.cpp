@@ -4,12 +4,17 @@ public:
         int n = nums.size();
 
         sort(nums.begin(), nums.end());
+
+        int first = lower_bound(nums.begin(), nums.end(), target) - nums.begin();
+        int last = upper_bound(nums.begin(), nums.end(), target)  - nums.begin();
+
         vector<int> ans;
-        for(int i=0; i<n; i++)
+        for(int i=first; i<last; i++)
         {
-            if(nums[i] == target)
-                ans.push_back(i);
+            ans.push_back(i);
         }
         return ans;
     }
 };
+// TC = O(nlogn) + O(last-first+1)
+// SC = O(last-first+1)
