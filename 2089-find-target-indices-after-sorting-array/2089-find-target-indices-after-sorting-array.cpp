@@ -1,20 +1,28 @@
+// Without Sorting :
+
 class Solution {
 public:
     vector<int> targetIndices(vector<int>& nums, int target) {
         int n = nums.size();
 
-        sort(nums.begin(), nums.end());
+        int smaller = 0;
+        int equals = 0;
+        for(int i=0; i<n; i++)
+        {
+            if(nums[i] < target)
+                smaller++;
 
-        int first = lower_bound(nums.begin(), nums.end(), target) - nums.begin();
-        int last = upper_bound(nums.begin(), nums.end(), target)  - nums.begin();
+            else if(nums[i] == target)
+                equals++;    
+        }
 
         vector<int> ans;
-        for(int i=first; i<last; i++)
+        for(int i=smaller; i < smaller + equals; i++)
         {
             ans.push_back(i);
         }
         return ans;
     }
 };
-// TC = O(nlogn) + O(last-first+1)
-// SC = O(last-first+1)
+// TC = O(n+k)
+// SC = O(k)
