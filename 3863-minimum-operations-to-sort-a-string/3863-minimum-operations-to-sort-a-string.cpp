@@ -1,22 +1,21 @@
 class Solution {
 public:
     int minOperations(string s) {
+        
+        char mini = s[0];
+        char maxi = s.back();
 
-        int mini = s[0] - 'a';
-        int maxi = s.back() - 'a';
-
-        for (char c : s) {
-            mini = min(mini, c - 'a');
-            maxi = max(maxi, c - 'a');
+        for(char c : s)
+        {
+            mini = min(mini, c);
+            maxi = max(maxi, c);
         }
 
-        if (s.size() == 1) {
+        if(s.size() == 1)
             return 0;
-        }
 
-        if (s.size() == 2) {
-            return s[0] <= s[1] ? 0 : -1;
-        }
+        if(s.size() == 2)
+            return s[0] <= s[1] ? 0 : -1;   
 
         int ans = 0;
         int n = s.size();
@@ -24,39 +23,35 @@ public:
         int minCount = 0;
         int maxCount = 0;
 
-        for (char c : s) {
-            if (c - 'a' == mini) {
+        for(char c : s)
+        {
+            if(mini == c)
                 minCount++;
-            }
-            if (c - 'a' == maxi) {
-                maxCount++;
-            }
-        }
 
-        if (mini != s[0] - 'a') {
-            ans++;
-        }
+            if(maxi == c)
+                maxCount++;    
+        }   
 
-        if (maxi != s.back() - 'a') {
-            ans++;
-        }
+        if(mini != s[0])  ans++;
 
-        if (ans == 0) {
+        if(maxi != s[n-1])  ans++;
 
+        if(ans == 0)
+        {
             string a = s;
-            sort(a.begin(),a.end());
+            sort(a.begin(), a.end());
 
-            for(int i = 1;i<n-1;i++){
-                if(a[i]!=s[i]){
+            for(int i=1; i<n; i++)
+            {
+                if(s[i] != a[i])
                     return 1;
-                }
             }
         }
 
-        if (s[0] - 'a' == maxi && s.back() - 'a' == mini) {
-            if (minCount == 1 && maxCount == 1) {
+        if(maxi == s[0] && mini == s[n-1])
+        {
+            if(maxCount == 1 && minCount == 1)
                 ans++;
-            }
         }
 
         return ans;
