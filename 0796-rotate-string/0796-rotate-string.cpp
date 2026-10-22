@@ -1,26 +1,29 @@
+// By concatenation :
+
+// If you concatenate a string with itself, it will contain all rotations as a substring in it.
+
 class Solution {
 public:
     bool rotateString(string s, string goal) {
         
-        if(s.size() != goal.size()) 
+        if(s.size() != goal.size())
             return false;
 
-        for(int i=0; i<s.size(); i++)
-        {
-            if(s == goal)
-                return true;
+        string temp = s+s;
 
-            // reverse(s.begin(), s.begin()+1);
-            // reverse(s.begin()+1, s.end());
-            // reverse(s.begin(), s.end());
+        if(temp.find(goal) != string::npos)
+            return true;
 
-            rotate(s.begin(), s.begin()+1, s.end()); // InBuilt left rotate function
-        }
-        return s==goal;
+        return false;        
     }
 };
-// TC = O(n^2)
-// SC = O(1)
+// TC = O(n)
+// SC = O(2n)
 
-// InBuilt left rotate function :
-// rotate(s.begin(), s.begin()-k, s.end()); 
+// 1. What is temp.find(goal)?
+
+// The find() function searches for goal inside temp. & return its index where the goal starts in the concatenated string.
+
+// 2. What is string::npos?
+
+// string::npos is a special constant that indicates the string was not found.
