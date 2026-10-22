@@ -1,36 +1,30 @@
-// Using 1 map :
+// Using 2 maps :
 
 class Solution {
 public:
     bool isIsomorphic(string s, string t) {
-        
-        if(s.size() != t.size())  
+
+        if(s.size() != t.size())
             return false;
 
-        map<char, char> mpp;
+        map<char, char> mpp1;
+        map<char, char> mpp2;
 
-        for(int i=0; i<s.size(); i++)
+        for(int i = 0; i < s.size(); i++)
         {
-            if(mpp.find(s[i]) == mpp.end()) // s[i] does not exists in map
+            if(mpp1.find(s[i]) == mpp1.end() &&
+               mpp2.find(t[i]) == mpp2.end())
             {
-                if(find_if(mpp.begin(), mpp.end(),
-                    [&](const auto& p)
-                    {
-                        return p.second == t[i];
-                    }) == mpp.end()) // t[i] does not exists in map
-                    {
-                        mpp[s[i]] = t[i];
-                    }
+                mpp1[s[i]] = t[i];
+                mpp2[t[i]] = s[i];
+            }
+            else
+            {
+                if(mpp1[s[i]] != t[i] || mpp2[t[i]] != s[i])
+                    return false;
+            }
+        }
 
-                else  // t[i] exists in map
-                    return false;
-            }
-            else  // s[i] exists in map
-            {
-                if(mpp[s[i]] != t[i]) // t[i] exists in map
-                    return false;
-            }
-        }  
-        return true;  
+        return true;
     }
 };
