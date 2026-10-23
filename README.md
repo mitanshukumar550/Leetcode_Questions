@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [1096-brace-expansion-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1096-brace-expansion-ii) |
 | [1386-cinema-seat-allocation](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1386-cinema-seat-allocation) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
 | [1096-brace-expansion-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0344-reverse-string) |
+| [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0856-score-of-parentheses) |
@@ -270,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
+| [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
 | [2029-stone-game-ix](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2029-stone-game-ix) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Game Theory
@@ -497,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Binary Search Tree
 |  |
@@ -518,4 +523,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0796-rotate-string) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
