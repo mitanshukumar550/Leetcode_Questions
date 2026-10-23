@@ -1,4 +1,4 @@
-// Using map : By storing the frequencies of characters
+// Using frequency array :
 
 class Solution {
 public:
@@ -7,22 +7,20 @@ public:
         if(s.size() != t.size())
             return false;
 
-        map<char, int> mpp;
+        int freq[26] = {0};
         for(int i=0; i<s.size(); i++)
         {
-            mpp[s[i]]++;
+            freq[s[i] - 'a']++;
+            freq[t[i] - 'a']--;
         }
-        for(int i=0; i<t.size(); i++)
+
+        for(int i=0; i<s.size(); i++)
         {
-            mpp[t[i]]--;
-        }
-        for(auto it : mpp)
-        {
-            if(it.second != 0)
+            if(freq[s[i] - 'a'] != 0)
                 return false;
         }
         return true;
     }
 };
-// TC = O(nlogk + nlogk + k)  n->length of string, k-> number of distinct characters in the map
+// TC = O(2n)  n->length of string
 // SC = O(1), because the number of possible characters is fixed. which is 26.
