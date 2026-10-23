@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [1096-brace-expansion-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1096-brace-expansion-ii) |
 | [1386-cinema-seat-allocation](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1386-cinema-seat-allocation) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0115-distinct-subsequences) |
 | [0205-isomorphic-strings](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0678-valid-parenthesis-string) |
