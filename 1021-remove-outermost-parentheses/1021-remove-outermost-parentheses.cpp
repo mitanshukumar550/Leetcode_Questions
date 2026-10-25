@@ -1,29 +1,30 @@
 class Solution {
 public:
     string removeOuterParentheses(string s) {
-        string ans;
-        int balance = 0;
-
+        
+        string ans = "";
+        int cnt = 0;
         for(char ch : s)
         {
             if(ch == '(')
             {
-                // If balance > 0, this '(' is not outermost
-                if(balance > 0)
+                if(cnt > 0)
                     ans += ch;
 
-                balance++;
+                cnt++;
             }
+
             else
             {
-                balance--;
+                cnt--;
 
-                // If balance > 0, this ')' is not outermost
-                if(balance > 0)
+                if(cnt > 0)
                     ans += ch;
+
             }
         }
-
         return ans;
     }
 };
+// TC = O(n)
+// SC = O(1)
