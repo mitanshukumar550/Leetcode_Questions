@@ -1,22 +1,25 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int depth = 0;
-        int ans = 0;
-
-        for(int i = 0; i < s.length(); i++)
+        
+        int cnt = 0;
+        int maxCnt = 0;
+        for(char ch: s)
         {
-            if(s[i] == '(')
+            if(ch == '(')
             {
-                depth++;
-                ans = max(ans, depth);
-            }
-            else if(s[i] == ')')
-            {
-                depth--;
-            }
-        }
+                cnt++;
 
-        return ans;
+                maxCnt = max(maxCnt, cnt);
+            }
+
+            else if(ch == ')')  
+            {
+                cnt--;
+
+                maxCnt = max(maxCnt, cnt);
+            }    
+        }
+        return maxCnt;
     }
 };
