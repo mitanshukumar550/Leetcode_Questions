@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0410-split-array-largest-sum) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0485-max-consecutive-ones](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0189-rotate-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1563-stone-game-v](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1563-stone-game-v) |
