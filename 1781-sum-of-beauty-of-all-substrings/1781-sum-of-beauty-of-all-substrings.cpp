@@ -1,4 +1,4 @@
-// Optimal Solution :
+// Brute Solution :
 
 class Solution {
 public:
@@ -13,7 +13,11 @@ public:
 
             for(int j = i; j < n; j++)
             {
-                freq[s[j]-'a']++;
+                int freq[26] = {0};
+                for(int k=i; k<=j; k++)
+                {
+                    freq[s[k]-'a']++;
+                }
 
                 int mini = INT_MAX;
                 int maxi = 0;
@@ -34,5 +38,5 @@ public:
         return sum;
     }
 };
-// TC = O(n*n*26) = O(n^2)
+// TC = O(n*n*n*26) = O(n^3)
 // SC = O(1)
