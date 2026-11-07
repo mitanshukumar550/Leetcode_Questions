@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1872-stone-game-viii) |
+| [1882-process-tasks-using-servers](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1882-process-tasks-using-servers) |
 | [1901-find-a-peak-element-ii](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1901-find-a-peak-element-ii) |
 | [2029-stone-game-ix](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -560,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0451-sort-characters-by-frequency) |
+| [1882-process-tasks-using-servers](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
