@@ -1,17 +1,18 @@
 class Solution {
 public:
     bool checkString(string s) {
-        bool foundB = false;
+        int n = s.size();
 
-        for(int i = 0; i < s.size(); i++) {
-            if(s[i] == 'b') {
-                foundB = true;
-            }
-            else if(s[i] == 'a' && foundB) {
-                return false;
-            }
+        int foundB = 0;
+        for(int i=0; i<n; i++)
+        {
+            if(s[i] == 'b')
+                foundB = 1;
+
+            else if(s[i] == 'a' && foundB)
+                return false;    
+                
         }
-
         return true;
     }
 };
