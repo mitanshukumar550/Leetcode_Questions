@@ -15,14 +15,14 @@ public:
                     continue;
 
                 // Prefer placing a bucket on the right
-                if((i < n-1 && hamsters[i+1] == '.') && arr[i+1] == 0)
+                if(i < n-1 && hamsters[i+1] == '.')
                 {
                     cnt++;
                     arr[i+1] = 1;
                 }     
 
                 // Otherwise, place a bucket on the left
-                else if((i != 0 && hamsters[i-1] == '.') && arr[i-1] == 0)
+                else if(i > 0 && hamsters[i-1] == '.')
                 {
                     cnt++;
                     arr[i-1] = 1;
