@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0189-rotate-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -577,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/0050-powx-n) |
 | [3483-unique-3-digit-even-numbers](https://github.com/mitanshukumar550/Leetcode_Questions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
