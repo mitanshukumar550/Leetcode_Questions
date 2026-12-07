@@ -1,7 +1,23 @@
 class Solution {
 public:
-    double myPow(double x, int n) {
+    double solve(double x, int n) {
+        if (n == 0)
+            return 1;
 
-        return pow(x,n);
+        double ans = solve(x, n / 2);
+
+        if (n % 2 == 0)
+            return ans * ans;
+        else
+            return ans * ans * x;
+    }
+
+    double myPow(double x, int n) { 
+        solve(x, n);
+
+        if(n<0)
+            return 1.0/solve(x, n);
+
+        return solve(x, n);    
     }
 };
