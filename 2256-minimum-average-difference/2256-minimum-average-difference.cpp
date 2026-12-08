@@ -3,42 +3,45 @@ public:
     int minimumAverageDifference(vector<int>& nums) {
         int n = nums.size();
 
-        long long totalSum = 0;
+        long long minDiff = INT_MAX;
+        long long diff = 0;
 
-        for(int i = 0; i < n; i++)
+        long long leftAvg = 0;
+        long long rightAvg = 0;
+
+        int index = -1;
+
+        long long totalSum = 0;
+        for(int i=0; i<n; i++)
         {
             totalSum += nums[i];
         }
-
+        
         long long leftSum = 0;
-        long long minDiff = LLONG_MAX;
+        long long rightSum = 0;
 
-        int ans = 0;
-
-        for(int i = 0; i < n; i++)
+        for(int j=0; j<n; j++)
         {
-            leftSum += nums[i];
+            leftSum += nums[j];
 
-            long long rightSum = totalSum - leftSum;
+            rightSum = totalSum - leftSum;
 
-            long long leftAvg = leftSum / (i + 1);
+            leftAvg = leftSum/(j+1);
 
-            long long rightAvg = 0;
+            if(j == n-1)
+                rightAvg = 0;
 
-            if(i != n - 1)
-            {
-                rightAvg = rightSum / (n - i - 1);
-            }
+            else
+                rightAvg = rightSum/(n-j-1);
 
-            long long diff = abs(leftAvg - rightAvg);
+            diff = abs(leftAvg - rightAvg);
 
             if(diff < minDiff)
             {
                 minDiff = diff;
-                ans = i;
-            }
+                index = j;
+            }      
         }
-
-        return ans;
+        return index;
     }
 };
